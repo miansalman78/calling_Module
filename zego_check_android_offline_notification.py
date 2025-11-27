@@ -3,6 +3,8 @@ import json
 import xml.etree.ElementTree as ET
 
 
+import utils.transport
+import utils.session
 class AndroidConfigChecker:
     def __init__(self) -> None:
         self._google_service_json_path = "./android/app/google-services.json"
